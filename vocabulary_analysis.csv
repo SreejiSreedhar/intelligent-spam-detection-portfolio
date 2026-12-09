@@ -1,0 +1,3 @@
+Category,Total_Tokens,Unique_Tokens,Vocabulary_Ratio
+ham,27494,5336,0.1940787080817633
+spam,9311,1575,0.16915476318333153

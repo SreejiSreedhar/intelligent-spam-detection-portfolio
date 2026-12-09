@@ -1,0 +1,22 @@
+{
+  "preprocessing": "Contact and numeric token masking before deduplication and split",
+  "train_records": 4069,
+  "test_records": 1018,
+  "threshold": 0.5,
+  "accuracy": 0.9842829076620825,
+  "precision": 0.9173553719008265,
+  "recall": 0.9487179487179487,
+  "f1": 0.9327731092436975,
+  "roc_auc": 0.9864348255025281,
+  "confusion_matrix": [
+    [
+      891,
+      10
+    ],
+    [
+      6,
+      111
+    ]
+  ],
+  "sklearn_version": "1.8.0"
+}

@@ -1,0 +1,8 @@
+mail_data.csv
+*.joblib
+*.keras
+*.safetensors
+spam_private_models/
+__pycache__/
+.ipynb_checkpoints/
+.env

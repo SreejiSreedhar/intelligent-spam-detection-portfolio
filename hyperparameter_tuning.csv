@@ -1,0 +1,9 @@
+params,mean_test_score,std_test_score,rank_test_score
+"{'classifier__C': 0.1, 'classifier__class_weight': 'balanced'}",0.9555514239443502,0.008804046370434138,1
+"{'classifier__C': 0.5, 'classifier__class_weight': 'balanced'}",0.9525297467920126,0.01662616587713663,2
+"{'classifier__C': 1, 'classifier__class_weight': 'balanced'}",0.9525297467920126,0.01662616587713663,2
+"{'classifier__C': 5, 'classifier__class_weight': 'balanced'}",0.9523391182115535,0.019580102477034605,4
+"{'classifier__C': 1, 'classifier__class_weight': None}",0.9522466326624206,0.019544758519876276,5
+"{'classifier__C': 5, 'classifier__class_weight': None}",0.9522466326624206,0.019544758519876276,5
+"{'classifier__C': 0.5, 'classifier__class_weight': None}",0.9497674092909817,0.02124337523111124,7
+"{'classifier__C': 0.1, 'classifier__class_weight': None}",0.9192832024829981,0.023130342498339604,8

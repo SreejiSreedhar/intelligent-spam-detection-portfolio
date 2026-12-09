@@ -1,0 +1,3 @@
+Category,Total_Messages,Avg_Characters,Avg_Words,Avg_Digits,Avg_Uppercase_Ratio
+ham,3160,70.67,14.68,0.3,0.0754
+spam,449,137.02,25.03,15.47,0.162

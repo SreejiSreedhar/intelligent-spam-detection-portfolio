@@ -1,0 +1,7 @@
+Message,Prediction,Spam_Score,Threshold,Model
+Can you call me when you finish work?,Ham,0.0007,0.15,DistilBERT
+Congratulations! Claim your free cash prize!,Spam,0.9353,0.15,DistilBERT
+Your appointment is confirmed for tomorrow.,Ham,0.0007,0.15,DistilBERT
+You have won a reward. Claim it immediately!,Ham,0.001,0.15,DistilBERT
+Please send me the meeting notes.,Ham,0.0007,0.15,DistilBERT
+Your package delivery is scheduled for Monday.,Ham,0.0051,0.15,DistilBERT

@@ -1,0 +1,11 @@
+Group,Variation,Message,Expected_Label,Spam_Score,Prediction,Correct
+Spam Example,Original,Claim your free cash prize now,1,0.7742505,1,True
+Spam Example,Uppercase,CLAIM YOUR FREE CASH PRIZE NOW,1,0.7742505,1,True
+Spam Example,Punctuation,Claim your free cash prize now!!!,1,0.18336296,1,True
+Spam Example,Spelling Variation,Claim your free cash prizz now,1,0.0005966042,0,False
+Spam Example,Whitespace,Claim   your   free cash prize now,1,0.7742505,1,True
+Ham Example,Original,Are we meeting tomorrow morning,0,0.00038315755,0,True
+Ham Example,Uppercase,ARE WE MEETING TOMORROW MORNING,0,0.00038315737,0,True
+Ham Example,Punctuation,Are we meeting tomorrow morning???,0,0.00046300062,0,True
+Ham Example,Spelling Variation,Are we meetng tomorrow morning,0,0.00037186313,0,True
+Ham Example,Whitespace,Are we   meeting tomorrow   morning,0,0.00038315755,0,True
